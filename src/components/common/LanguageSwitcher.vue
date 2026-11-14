@@ -103,30 +103,34 @@ onUnmounted(() => {
 .lang-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.45rem;
-  padding: 0.45rem 0.85rem;
+  height: 38px;
+  padding: 0 0.85rem;
   font-size: 0.82rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--color-white);
-  background: rgba(255, 255, 255, 0.12);
-  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: var(--border-radius-full);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   cursor: pointer;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  box-sizing: border-box;
+  white-space: nowrap;
 }
 
 .lang-btn:hover {
-  background: rgba(255, 255, 255, 0.22);
-  border-color: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.35);
   transform: translateY(-1px);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
 
 .lang-btn.is-open {
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.22);
   border-color: var(--color-turquoise);
   box-shadow: 0 0 0 3px rgba(24, 183, 176, 0.25);
 }
@@ -134,18 +138,18 @@ onUnmounted(() => {
 /* Scrolled Navbar Adaptations */
 :global(.header.scrolled) .lang-btn {
   color: var(--color-deep-navy);
-  background: rgba(8, 126, 164, 0.07);
-  border-color: rgba(8, 126, 164, 0.2);
+  background: rgba(8, 126, 164, 0.05);
+  border-color: rgba(8, 126, 164, 0.14);
 }
 
 :global(.header.scrolled) .lang-btn:hover {
-  background: rgba(8, 126, 164, 0.14);
-  border-color: rgba(8, 126, 164, 0.35);
+  background: rgba(8, 126, 164, 0.1);
+  border-color: rgba(8, 126, 164, 0.25);
   color: var(--color-ocean-blue);
 }
 
 :global(.header.scrolled) .lang-btn.is-open {
-  background: rgba(8, 126, 164, 0.15);
+  background: rgba(8, 126, 164, 0.12);
   border-color: var(--color-ocean-blue);
 }
 
@@ -267,7 +271,7 @@ onUnmounted(() => {
   transform: translateY(-8px) scale(0.96);
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
   .lang-btn {
     color: var(--color-deep-navy);
     background: rgba(8, 126, 164, 0.08);
